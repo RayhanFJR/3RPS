@@ -6,7 +6,7 @@
 //==================================================================
 
 // *** JUMLAH TITIK PER TRAJEKTORI ***
-const int JUMLAH_TITIK_T1 = 816;
+const int JUMLAH_TITIK_T1 = 912;  // data_1 retimed (vmax 4 mm/s); asli 816 di data/data_1_orig
 const int JUMLAH_TITIK_T2 = 1370;
 const int JUMLAH_TITIK_T3 = 1201;
 const int MAX_TITIK = 1370;  // Maximum untuk alokasi array
@@ -22,9 +22,9 @@ const bool ENABLE_TELEMETRY_CONSOLE = true;
 // *** KONFIGURASI FILTER GRAFIK HMI (PER TRAJEKTORI) ***
 // Trajektori 1
 const int GRAFIK_START_INDEX_T1 = 1;
-const int GRAFIK_END_INDEX_T1 = 816;
+const int GRAFIK_END_INDEX_T1 = 912;
 const int GAIT_START_INDEX_T1 = 1;
-const int GAIT_END_INDEX_T1 = 816;
+const int GAIT_END_INDEX_T1 = 912;
 
 // Trajektori 2
 const int GRAFIK_START_INDEX_T2 = 1;
